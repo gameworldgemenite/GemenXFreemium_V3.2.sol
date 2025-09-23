@@ -1,4 +1,4 @@
-# GemenXFreemium_V3.2.sol
+# GemenXFreemium_V3_2.sol
 NFT, GAMING 
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
